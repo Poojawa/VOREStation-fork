@@ -66,7 +66,7 @@
 
 	message = encode_html_emphasis(message)
 
-	say_dead_direct("[pick("complains","moans","whines","laments","blubbers")], " + span_message("\"[message]\""), src)
+	say_dead_direct(span_message("\"[message]\""), src)
 
 /mob/proc/say_understands(mob/other, datum/language/speaking = null)
 	if(stat == DEAD)
